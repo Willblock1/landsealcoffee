@@ -1,0 +1,3 @@
+{% comment %} The tasting paragraph: the second paragraph of the product description, or all of it. {% endcomment %}
+{%- assign cn_parts = product.description | split: '</p>' -%}
+{%- if cn_parts.size > 2 -%}{{ cn_parts[1] | strip_html | strip }}{%- else -%}{{ product.description | strip_html | truncatewords: 40 }}{%- endif -%}

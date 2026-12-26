@@ -1,78 +1,170 @@
 {
   "sections": {
-    "main": {
-      "type": "land-seal-home",
+    "chooser": {
+      "type": "brew-chooser",
       "settings": {
-        "roast_level": "Medium",
-        "best_for": "Drip \u00b7 Pour-over"
-      },
+        "heading": "How do you drink your coffee?",
+        "text": "Whole beans, roasted in Indianapolis after you order. Pick your brew and we'll show you the coffees that suit it.",
+        "espresso_label": "Espresso",
+        "espresso_text": "Full body, chocolate, straight or with milk",
+        "drip_label": "Drip & pour-over",
+        "drip_text": "Fruit, florals and a clean cup"
+      }
+    },
+    "espresso": {
+      "type": "brew-coffees",
       "blocks": {
+        "dose": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Coffee in",
+            "value": "18 g"
+          }
+        },
+        "yield": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Espresso out",
+            "value": "36 g"
+          }
+        },
+        "time": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Time",
+            "value": "25–30 sec"
+          }
+        },
+        "grind": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Grind",
+            "value": "Fine"
+          }
+        },
         "colombia": {
           "type": "upcoming_coffee",
           "settings": {
-            "enabled": true,
             "product_handle": "colombia-honey-process-aponte-12-oz",
             "title": "Colombia Honey Process Aponte",
-            "notes": "Molasses, red fruit, and bittersweet cocoa. Full-bodied honey process coffee.",
-            "brew_method": "For espresso",
-            "price_cents": 2400
-          }
-        },
-        "georges": {
-          "type": "upcoming_coffee",
-          "settings": {
-            "enabled": true,
-            "product_handle": "georges-wonder-blend-12-oz",
-            "title": "George's Wonder Blend",
-            "notes": "Rich chocolate, gentle fruit accents, and a full body.",
-            "brew_method": "For espresso",
-            "price_cents": 2200
-          }
-        },
-        "kenya": {
-          "type": "upcoming_coffee",
-          "settings": {
-            "enabled": true,
-            "product_handle": "kenya-nyeri-mahiga-ab-12-oz",
-            "title": "Kenya Nyeri Mahiga AB",
-            "notes": "Black currant, cranberry, and warm spice with tea-like aromatics.",
-            "brew_method": "For drip \u00b7 Pour-over",
-            "price_cents": 2400
-          }
-        },
-        "costa": {
-          "type": "upcoming_coffee",
-          "settings": {
-            "enabled": true,
-            "product_handle": "costa-rica-tarrazu-beneficio-los-angeles-12-oz",
-            "title": "Costa Rica Beneficio Los Angeles",
-            "notes": "Dried peach, fig, and cocoa with a round body and rustic sweetness.",
-            "brew_method": "For drip \u00b7 Pour-over",
-            "price_cents": 2400
-          }
-        },
-        "ethiopia": {
-          "type": "upcoming_coffee",
-          "settings": {
-            "enabled": true,
-            "product_handle": "ethiopia-dry-process-kercha-haruse-12-oz",
-            "title": "Ethiopia Kercha Haruse",
-            "notes": "Fresh citrus, stone fruit, delicate florals, and black tea.",
-            "brew_method": "For drip \u00b7 Pour-over",
-            "price_cents": 2300
+            "notes": "Molasses, red fruit, and bittersweet cocoa. Full-bodied honey process coffee."
           }
         }
       },
       "block_order": [
-        "colombia",
-        "georges",
-        "kenya",
-        "costa",
-        "ethiopia"
-      ]
+        "dose",
+        "yield",
+        "time",
+        "grind",
+        "colombia"
+      ],
+      "settings": {
+        "method": "espresso",
+        "heading": "Espresso",
+        "text": "Fuller coffees that hold up under pressure and cut through milk.",
+        "lead_product": "georges-wonder-blend-12-oz",
+        "lead_label": "Start here",
+        "recipe_heading": "A good starting shot"
+      }
+    },
+    "drip": {
+      "type": "brew-coffees",
+      "blocks": {
+        "dose": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Coffee",
+            "value": "25 g"
+          }
+        },
+        "water": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Water",
+            "value": "400 g"
+          }
+        },
+        "time": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Time",
+            "value": "3–4 min"
+          }
+        },
+        "grind": {
+          "type": "recipe_step",
+          "settings": {
+            "label": "Grind",
+            "value": "Medium"
+          }
+        }
+      },
+      "block_order": [
+        "dose",
+        "water",
+        "time",
+        "grind"
+      ],
+      "settings": {
+        "method": "drip",
+        "heading": "Drip & pour-over",
+        "text": "Coffees with more going on in the cup, for a dripper or the machine on your counter.",
+        "lead_product": "ethiopia-dry-process-kercha-haruse-12-oz",
+        "lead_label": "Start here",
+        "recipe_heading": "A good starting pour"
+      }
+    },
+    "story": {
+      "type": "story",
+      "settings": {
+        "heading": "It started with a popcorn popper.",
+        "text": "<p>I've always loved coffee, but by 2021 I was growing tired of what I could find at Starbucks and the grocery store. With two weeks between jobs, I had an idea: roast my own.</p><p>I did a little research, bought a popcorn popper, and started roasting on the stove in our one-bedroom apartment. I wouldn't recommend that approach—the smell took over, and I came a little too close to burning down the building more than once.</p><p>I've since upgraded to a proper roaster and a dedicated setup in my garage. Pour-over is still how I most often drink coffee, though I've spent plenty of time mastering espresso for my wife and friends.</p>",
+        "principle": "Great coffee comes down to quality beans and a fresh roast.",
+        "closing": "<p>Like bread, coffee gets stale. That's why I roast only after you place your order—so you can experience it at its freshest.</p>",
+        "name_heading": "Why Land Seal?",
+        "name_text": "<p>While we were living in San Francisco, we often saw seals in the bay—and couldn't help noticing how much they looked like our dog, Finn, a pitty mix. Now that we're in Indiana, the name honors our sea-dog friends back in the bay through our own dog: the land seal.</p>"
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "ground": {
+          "type": "question",
+          "settings": {
+            "question": "Do you sell ground coffee?",
+            "answer": "<p>No—Land Seal coffee is sold as whole bean only, so it stays fresh until you're ready to grind and brew it.</p>"
+          }
+        },
+        "roasted": {
+          "type": "question",
+          "settings": {
+            "question": "When is the coffee roasted?",
+            "answer": "<p>Every order goes into the roasting queue after purchase. We roast in small batches, then pack and ship within 2–3 business days.</p>"
+          }
+        },
+        "store": {
+          "type": "question",
+          "settings": {
+            "question": "How should I store the beans?",
+            "answer": "<p>Keep the bag sealed in a cool, dry cupboard. Skip the fridge and grind only what you need before brewing.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "ground",
+        "roasted",
+        "store"
+      ],
+      "settings": {
+        "heading": "Before you brew"
+      }
     }
   },
   "order": [
-    "main"
+    "chooser",
+    "espresso",
+    "drip",
+    "story",
+    "faq"
   ]
 }
