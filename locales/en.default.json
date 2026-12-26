@@ -6,16 +6,23 @@
   },
   "storefront": {
     "empty": {
-      "eyebrow": "Current roast",
-      "heading": "Coffee is currently unavailable",
-      "description": "Please check back for our next available roast."
+      "description": "The next small batch is being prepared. Check back soon."
     },
     "upcoming": {
-      "badge": "Coming soon",
-      "format": "12 oz \u00b7 Whole bean",
-      "eyebrow": "ON THE WAY",
-      "heading": "Coming soon",
-      "description": "Our next coffees are on their way. Available to order once the beans arrive."
+      "badge": "Coming soon"
+    },
+    "brew": {
+      "add": "Add to cart",
+      "sold_out": "Sold out",
+      "subscribe": "Or subscribe and save",
+      "espresso": "Espresso",
+      "drip": "Drip & pour-over",
+      "both": "Espresso, drip and pour-over",
+      "good_for": "Good for",
+      "roasted": "Roasted to order, ships in 2–3 business days"
+    },
+    "story": {
+      "logo_alt": "Land Seal Coffee Roasters logo, a dog's head above waves"
     }
   }
 }

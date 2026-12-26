@@ -1,7 +1,15 @@
 <footer class="site-footer">
-  <img src="{{ 'land-seal-logo.png' | asset_url }}" alt="{{ shop.name | escape }}" width="70" height="70">
-  <div><strong>LAND SEAL COFFEE ROASTERS</strong><p>Born in San Francisco · Roasted in Indianapolis</p></div>
-  <p>© {{ 'now' | date: '%Y' }} {{ shop.name }}</p>
+  <div class="wrap">
+    <img src="{{ 'land-seal-badge.webp' | asset_url }}" alt="" width="84" height="84">
+    <div><strong>Land Seal Coffee Roasters</strong><p>Born in San Francisco. Roasted in Indianapolis.</p></div>
+    <nav aria-label="Footer navigation">
+      <a href="{{ routes.root_url }}#espresso">{{ 'storefront.brew.espresso' | t }}</a>
+      <a href="{{ routes.root_url }}#drip">{{ 'storefront.brew.drip' | t }}</a>
+      <a href="{{ routes.root_url }}#story">Our story</a>
+      {% for link in linklists.footer.links %}<a href="{{ link.url }}">{{ link.title | escape }}</a>{% endfor %}
+    </nav>
+    <p>© {{ 'now' | date: '%Y' }} Land Seal Coffee Roasters</p>
+  </div>
 </footer>
 
 {% schema %}

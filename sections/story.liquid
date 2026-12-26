@@ -1,0 +1,30 @@
+<section class="story" id="story">
+  <div class="wrap story__grid">
+    <div class="story__side">
+      <img src="{{ 'land-seal-badge.webp' | asset_url }}" alt="{{ 'storefront.story.logo_alt' | t }}" width="640" height="640" loading="lazy">
+      <h3>{{ section.settings.name_heading | escape }}</h3>
+      <div class="story__text">{{ section.settings.name_text }}</div>
+    </div>
+    <div class="story__main">
+      <h2>{{ section.settings.heading | escape }}</h2>
+      <div class="story__text">{{ section.settings.text }}</div>
+      <p class="story__principle">{{ section.settings.principle | escape }}</p>
+      <div class="story__text">{{ section.settings.closing }}</div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Our story",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "richtext", "id": "text", "label": "Story" },
+    { "type": "text", "id": "principle", "label": "Principle" },
+    { "type": "richtext", "id": "closing", "label": "Closing" },
+    { "type": "text", "id": "name_heading", "label": "Name heading" },
+    { "type": "richtext", "id": "name_text", "label": "Name story" }
+  ],
+  "presets": [{ "name": "Our story" }]
+}
+{% endschema %}

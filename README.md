@@ -6,11 +6,11 @@ The storefront introduces the current roast, tells the Land Seal story, and conn
 
 ## What's included
 
-- Homepage with a featured coffee product, brand story, and brewing FAQ.
+- Homepage organized by brew method, with brand story and FAQ.
 - Product page with variant selection, quantity, and add-to-cart form.
 - Cart template.
 - Shared header, footer, styles, and lightweight JavaScript.
-- Theme editor settings for the featured product, roast level, and brewing method.
+- Theme editor settings for lead coffees, recipes and coming-soon coffees.
 
 Built with Shopify Liquid, JSON templates, CSS, and vanilla JavaScript. There is no package manifest or separate frontend build step in this repository.
 
@@ -22,7 +22,8 @@ Built with Shopify Liquid, JSON templates, CSS, and vanilla JavaScript. There is
 | `assets/theme.js` | Product form submission feedback |
 | `assets/land-seal-logo.png` | Brand logo |
 | `layout/theme.liquid` | Shared page layout, fonts, metadata, and assets |
-| `sections/land-seal-home.liquid` | Homepage content and featured product settings |
+| `sections/brew-chooser.liquid`, `sections/brew-coffees.liquid` | Homepage brew chooser and coffee lists |
+| `sections/story.liquid`, `sections/faq.liquid` | Brand story and FAQ |
 | `sections/main-product.liquid` | Product page |
 | `sections/main-cart.liquid` | Cart page |
 | `sections/header.liquid`, `sections/footer.liquid` | Shared navigation and footer |
@@ -52,21 +53,17 @@ Follow the authentication prompts and open the preview or theme editor link retu
 
 See the [theme dev reference](https://shopify.dev/docs/api/shopify-cli/theme/theme-dev) for preview options.
 
-## Configure the current roast
+## Organize coffees by brew
 
-In the preview's theme editor:
+The homepage sorts coffees by how customers drink them, using product tags:
 
-1. Open the homepage.
-2. Select the **Land Seal storefront** section.
-3. Choose a product under **Current coffee product**.
-4. Set **Roast level** and **Best for**.
-5. Save and check the preview.
+- `espresso`: shows under Espresso
+- `drip`: shows under Drip & pour-over
+- both tags, or neither: shows in both
 
-The featured product supplies its title, price, description, variants, and availability from Shopify. Publish the product to the Online Store sales channel so it is available to the theme. If no product is selected or accessible, the homepage displays a customer-facing availability message.
+Pick the lead coffee, recipe numbers and coming-soon coffees for each brew in the theme editor, under **Coffees by brew**. A coming-soon coffee hides once its product is published. The story and FAQ are editable there too.
 
-The repository does not yet select a featured product in `templates/index.json`. Choose the actual product in the theme editor once it is available; no sample product handle or variant ID is hard-coded.
-
-Manage product details and inventory in Shopify. The brand story, FAQ, origin list, and shipping copy are currently written directly in `sections/land-seal-home.liquid`; edit that file to change them.
+Products without a photo get an illustrated bag from `snippets/coffee-bag.liquid`. The tasting text is the second paragraph of the product description.
 
 ## Validation
 

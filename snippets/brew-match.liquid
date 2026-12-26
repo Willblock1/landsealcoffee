@@ -1,0 +1,9 @@
+{% comment %}
+  Prints which brew methods a coffee suits: "espresso", "drip" or "both".
+  Set it with the product tags espresso and drip. No brew tag means both.
+{% endcomment %}
+{%- assign bm_tags = product.tags | join: ',' | downcase | prepend: ',' | append: ',' -%}
+{%- assign bm_e = false -%}{%- assign bm_d = false -%}
+{%- if bm_tags contains ',espresso,' -%}{%- assign bm_e = true -%}{%- endif -%}
+{%- if bm_tags contains ',drip,' or bm_tags contains ',pour-over,' -%}{%- assign bm_d = true -%}{%- endif -%}
+{%- if bm_e == bm_d -%}both{%- elsif bm_e -%}espresso{%- else -%}drip{%- endif -%}

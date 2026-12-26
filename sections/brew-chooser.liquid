@@ -1,0 +1,31 @@
+<section class="chooser">
+  <div class="chooser__intro">
+    <h1>{{ section.settings.heading | escape }}</h1>
+    <p>{{ section.settings.text | escape }}</p>
+  </div>
+  <div class="chooser__doors">
+    <a class="door door--espresso" href="#espresso">
+      <span class="door__label"><strong>{{ section.settings.espresso_label | escape }}</strong><span>{{ section.settings.espresso_text | escape }}</span></span>
+      {% render 'art-espresso' %}
+    </a>
+    <a class="door door--drip" href="#drip">
+      <span class="door__label"><strong>{{ section.settings.drip_label | escape }}</strong><span>{{ section.settings.drip_text | escape }}</span></span>
+      {% render 'art-pour-over' %}
+    </a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brew chooser",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "How do you drink your coffee?" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Whole beans, roasted in Indianapolis after you order. Pick your brew and we'll show you the coffees that suit it." },
+    { "type": "text", "id": "espresso_label", "label": "Espresso label", "default": "Espresso" },
+    { "type": "text", "id": "espresso_text", "label": "Espresso text", "default": "Full body, chocolate, straight or with milk" },
+    { "type": "text", "id": "drip_label", "label": "Drip label", "default": "Drip & pour-over" },
+    { "type": "text", "id": "drip_text", "label": "Drip text", "default": "Fruit, florals and a clean cup" }
+  ],
+  "presets": [{ "name": "Brew chooser" }]
+}
+{% endschema %}

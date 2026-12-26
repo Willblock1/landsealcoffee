@@ -2,14 +2,15 @@
   <div class="announcement">{{ section.settings.announcement | escape }}</div>
 {% endif %}
 <header class="site-header">
-  <a class="brand" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }} home">
-    <img src="{{ 'land-seal-logo.png' | asset_url }}" alt="{{ shop.name | escape }}" width="58" height="58">
-    <span>LAND SEAL</span>
+  <a class="brand" href="{{ routes.root_url }}" aria-label="Land Seal home">
+    <img src="{{ 'land-seal-badge.webp' | asset_url }}" alt="" width="58" height="58">
+    <span>Land Seal</span>
   </a>
   <nav aria-label="Main navigation">
-    <a href="{{ routes.root_url }}#coffee">Coffee</a>
+    <a href="{{ routes.root_url }}#espresso">{{ 'storefront.brew.espresso' | t }}</a>
+    <a href="{{ routes.root_url }}#drip">{{ 'storefront.brew.drip' | t }}</a>
     <a href="{{ routes.root_url }}#story">Our story</a>
-    <a href="{{ routes.root_url }}#faq">FAQ</a>
+    <a class="nav-faq" href="{{ routes.root_url }}#faq">FAQ</a>
   </nav>
   <a class="cart-button" href="{{ routes.cart_url }}">Cart <span data-cart-count>{{ cart.item_count }}</span></a>
 </header>
