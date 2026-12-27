@@ -191,6 +191,8 @@ a{color:inherit}
   .standalone-product__media .bag{width:min(52%,240px)}
   .recipe{grid-template-columns:1fr}
   .story__main{order:-1}
+  .site-footer .wrap{grid-template-columns:auto 1fr}
+  .site-footer nav{grid-column:1/-1}
   .story__side img{width:220px}
 }
 @media(max-width:560px){
@@ -208,8 +210,6 @@ a{color:inherit}
   .coffee__pack{padding:0;align-self:start}
   .coffee__pack .bag,.coffee__pack img{width:84px}
   .recipe dl{grid-template-columns:1fr 1fr}
-  .site-footer .wrap{grid-template-columns:auto 1fr}
-  .site-footer nav{grid-column:1/-1}
   .cart-line{grid-template-columns:64px 1fr auto}
   .cart-line .bag,.cart-line img{width:60px}
   .cart-line label{grid-column:2}
