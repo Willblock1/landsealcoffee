@@ -4,6 +4,7 @@
 {%- assign lead = section.settings.lead_product -%}
 {%- if lead != blank and lead.available == false -%}{%- assign lead = blank -%}{%- endif -%}
 <section class="brew brew--{{ method }}" id="{{ method }}">
+  {% if method == 'espresso' %}<div class="wave wave--deep" aria-hidden="true"></div>{% render 'art-seal' %}{% endif %}
   <div class="brew__lead">
     <div class="wrap brew__lead-grid">
       <div class="brew__title">
@@ -85,6 +86,7 @@
       </dl>
     </div>
   </div>
+  {% if method == 'espresso' %}{% render 'seafloor' %}{% endif %}
 </section>
 
 {% schema %}

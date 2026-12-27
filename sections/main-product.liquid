@@ -4,6 +4,7 @@
       {{ product.featured_image | image_url: width: 1200 | image_tag: loading: 'eager', alt: product.featured_image.alt }}
     {% else %}
       {% render 'coffee-bag', title: product.title %}
+      <div class="wave wave--far" aria-hidden="true"></div>
     {% endif %}
   </div>
   <div class="product-info">

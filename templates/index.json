@@ -61,7 +61,7 @@
       "settings": {
         "method": "espresso",
         "heading": "Espresso",
-        "text": "Fuller coffees that hold up under pressure and cut through milk.",
+        "text": "Fuller coffees from the deep end. They hold up under pressure and cut through milk.",
         "lead_product": "georges-wonder-blend-12-oz",
         "lead_label": "Start here",
         "recipe_heading": "A good starting shot"
@@ -108,7 +108,7 @@
       "settings": {
         "method": "drip",
         "heading": "Drip & pour-over",
-        "text": "Coffees with more going on in the cup, for a dripper or the machine on your counter.",
+        "text": "Fruit, florals and lighter cups, up near the surface.",
         "lead_product": "ethiopia-dry-process-kercha-haruse-12-oz",
         "lead_label": "Start here",
         "recipe_heading": "A good starting pour"
@@ -162,8 +162,8 @@
   },
   "order": [
     "chooser",
-    "espresso",
     "drip",
+    "espresso",
     "story",
     "faq"
   ]
