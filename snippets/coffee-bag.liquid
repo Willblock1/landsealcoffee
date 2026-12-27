@@ -7,7 +7,7 @@
 {%- assign bag_color = '#1767aa' -%}
 {%- assign bag_ink = '#ffffff' -%}
 {%- if bag_key contains 'costa rica' -%}{%- assign bag_name = 'Costa Rica' -%}{%- assign bag_color = '#ffa36b' -%}{%- assign bag_ink = '#14283c' -%}
-{%- elsif bag_key contains 'george' -%}{%- assign bag_color = '#14283c' -%}
+{%- elsif bag_key contains 'george' -%}{%- assign bag_color = '#f15a35' -%}{%- assign bag_ink = '#14283c' -%}
 {%- elsif bag_key contains 'ethiopia' -%}{%- assign bag_color = '#ffc845' -%}{%- assign bag_ink = '#14283c' -%}
 {%- elsif bag_key contains 'kenya' -%}{%- assign bag_color = '#b3264f' -%}
 {%- elsif bag_key contains 'burundi' -%}{%- assign bag_color = '#6d3a8a' -%}
@@ -23,5 +23,5 @@
   <path d="M19 48h162v5H19z" fill="#000" opacity=".22"/>
   <path d="M12 24h176v11H12z" fill="#fcf2dd"/>
   <image href="{{ 'land-seal-badge.webp' | asset_url }}" x="42" y="68" width="116" height="116"/>
-  <text x="100" y="222" text-anchor="middle" fill="{{ bag_ink }}" font-family="Gabarito, 'Arial Rounded MT Bold', sans-serif" font-weight="800" font-size="{% if bag_name.size > 8 %}25{% else %}29{% endif %}">{{ bag_name | escape }}</text>
+  <text x="100" y="222" text-anchor="middle" fill="{{ bag_ink }}" font-family="Caprasimo, Cooper, serif" font-weight="400" font-size="{% if bag_name.size > 8 %}24{% else %}28{% endif %}">{{ bag_name | escape }}</text>
 </svg>

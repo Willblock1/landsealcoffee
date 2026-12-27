@@ -1,10 +1,11 @@
 <footer class="site-footer">
+  <div class="wave wave--deep" aria-hidden="true"></div>
   <div class="wrap">
     <img src="{{ 'land-seal-badge.webp' | asset_url }}" alt="" width="84" height="84">
     <div><strong>Land Seal Coffee Roasters</strong><p>Born in San Francisco. Roasted in Indianapolis.</p></div>
     <nav aria-label="Footer navigation">
-      <a href="{{ routes.root_url }}#espresso">{{ 'storefront.brew.espresso' | t }}</a>
       <a href="{{ routes.root_url }}#drip">{{ 'storefront.brew.drip' | t }}</a>
+      <a href="{{ routes.root_url }}#espresso">{{ 'storefront.brew.espresso' | t }}</a>
       <a href="{{ routes.root_url }}#story">Our story</a>
       {% for link in linklists.footer.links %}<a href="{{ link.url }}">{{ link.title | escape }}</a>{% endfor %}
     </nav>
