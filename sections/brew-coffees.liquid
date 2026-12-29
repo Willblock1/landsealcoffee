@@ -75,8 +75,8 @@
     </ul>
     {% if shown == 0 and lead == blank %}<p class="empty">{{ 'storefront.empty.description' | t }}</p>{% endif %}
 
-    <div class="recipe">
-      <h3>{{ section.settings.recipe_heading | escape }}</h3>
+    <details class="recipe">
+      <summary><h3>{{ section.settings.recipe_heading | escape }}</h3></summary>
       <dl>
         {% for block in section.blocks %}
           {% if block.type == 'recipe_step' %}
@@ -84,7 +84,7 @@
           {% endif %}
         {% endfor %}
       </dl>
-    </div>
+    </details>
   </div>
   {% if method == 'espresso' %}{% render 'seafloor' %}{% endif %}
 </section>
