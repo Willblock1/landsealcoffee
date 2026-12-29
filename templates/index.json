@@ -4,11 +4,13 @@
       "type": "brew-chooser",
       "settings": {
         "heading": "How do you drink your coffee?",
-        "text": "Whole beans, roasted in Indianapolis after you order. Pick your brew and we'll show you the coffees that suit it.",
+        "text": "Whole beans, roasted in Indianapolis after you order.",
         "espresso_label": "Espresso",
         "espresso_text": "Full body, chocolate, straight or with milk",
+        "espresso_button": "See espresso coffees",
         "drip_label": "Drip & pour-over",
-        "drip_text": "Fruit, florals and a clean cup"
+        "drip_text": "Fruit, florals and a clean cup",
+        "drip_button": "See drip coffees"
       }
     },
     "espresso": {
